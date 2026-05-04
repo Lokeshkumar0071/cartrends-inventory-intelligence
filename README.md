@@ -19,7 +19,7 @@ Since this is a lightweight, frontend-only application, there is no need to inst
 ##  Dashboard Preview
 ![Dashboard Preview](Project_Img1.png)
 ![Dashboard Preview](Project_Img2.png)
-![Dashboard Preview](Project_Img3.png)
+![Dashboard Preview](Project_img3.png)
 ![Dashboard Preview](Project_Img4.png)
 ## Business Logic Explained
 * **Reorder Point Formula:** `(Lead Time × Daily Sales) + Safety Stock (7 Days)`
